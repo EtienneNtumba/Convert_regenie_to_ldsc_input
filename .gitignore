@@ -1,0 +1,18 @@
+# Fichiers de données
+*.gz
+*.txt
+*.tsv
+*.csv
+*.tar.gz
+*.vcf
+
+# Python
+__pycache__/
+*.pyc
+
+# Environnements
+venv/
+env/
+
+# OS
+.DS_Store
